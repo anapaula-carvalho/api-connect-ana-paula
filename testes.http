@@ -1,0 +1,53 @@
+PUT http://localhost:3000/api/usuarios/1
+Content-Type: application/json
+
+{
+    "nome": "Usuário atualizado",
+    "email": "atualizado@exemplo.com"
+}
+
+###
+
+DELETE http://localhost:3000/api/usuarios/1
+###
+
+POST http://localhost:3000/api/usuarios
+Content-Type: application/json
+
+{
+    "nome": "",
+    "email": ""
+}
+###
+
+POST http://localhost:3000/api/usuarios
+Content-Type: application/json
+
+{
+    "nome": "Maria",
+    "email": "maria@exemplo.com"
+}
+###
+
+POST http://localhost:3000/api/usuarios
+Content-Type: application/json
+
+{
+    "nome": "João",
+    "email": "joao@exemplo.com"
+}
+###
+
+POST http://localhost:3000/api/usuarios
+Content-Type: application/json
+
+{
+    "nome": "Carlos"
+}
+###
+
+GET http://localhost:3000/api/usuarios
+
+###
+
+GET http://localhost:3000/api/usuarios/999
